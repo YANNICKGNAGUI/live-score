@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 name: Premier Workflow
 on: push
 jobs:
