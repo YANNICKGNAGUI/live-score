@@ -1,0 +1,12 @@
+name: Declencheurs
+on:
+ push:
+  branches:  [master]
+ pull_request:
+ Worktflow_dispatch:
+jobs:
+ info:
+  runs-on:  ubuntu-latest
+  steps:
+   -  run:  echo "Evenement  = ${{ github.ref_name }}"
+   
