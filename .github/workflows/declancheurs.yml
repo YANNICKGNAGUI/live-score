@@ -1,4 +1,4 @@
-name: Declancheurs
+name: declancheurs
 on:
   push:
     branches: [main]
@@ -6,6 +6,6 @@ on:
   workflow_dispatch:
 jobs:
   info:
-     runs-on: ubuntu-latest
-     steps:
-      - run: echo "Evenement = ${{ github.event_name }}, branch = ${{ github.ref_name}}"
+    runs-on: unbuntu-latest
+    steps:
+        - run: echo "Evenement = ${{ github.event_name }}, branche = ${{ github.ref_name }}"
